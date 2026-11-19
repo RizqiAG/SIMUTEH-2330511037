@@ -1,0 +1,61 @@
+nama,kelas,kondisi,persen_acuan,persen_prediksi,jumlah_acuan,jumlah_prediksi,kelas_prediksi,kelas_acuan
+teh_001.png,sehat,normal,0.0,0.049,0,1,Sehat,Sehat
+teh_002.png,sehat,gelap,0.0,0.0,0,0,Sehat,Sehat
+teh_003.png,sehat,terang,0.0,0.0,0,0,Sehat,Sehat
+teh_004.png,sehat,kontras_rendah,0.0,0.0,0,0,Sehat,Sehat
+teh_005.png,sehat,bayangan,0.0,0.0,0,0,Sehat,Sehat
+teh_006.png,sehat,normal,0.0,0.052,0,2,Sehat,Sehat
+teh_007.png,sehat,gelap,0.0,0.0,0,0,Sehat,Sehat
+teh_008.png,sehat,terang,0.0,0.084,0,3,Sehat,Sehat
+teh_009.png,sehat,kontras_rendah,0.0,0.0,0,0,Sehat,Sehat
+teh_010.png,sehat,bayangan,0.0,0.0,0,0,Sehat,Sehat
+teh_011.png,sehat,normal,0.0,0.0,0,0,Sehat,Sehat
+teh_012.png,sehat,gelap,0.0,0.0,0,0,Sehat,Sehat
+teh_013.png,sehat,terang,0.0,0.0,0,0,Sehat,Sehat
+teh_014.png,sehat,kontras_rendah,0.0,0.031,0,1,Sehat,Sehat
+teh_015.png,sehat,bayangan,0.0,0.031,0,1,Sehat,Sehat
+teh_016.png,sehat,normal,0.0,0.0,0,0,Sehat,Sehat
+teh_017.png,sehat,gelap,0.0,0.0,0,0,Sehat,Sehat
+teh_018.png,sehat,terang,0.0,0.0,0,0,Sehat,Sehat
+teh_019.png,sehat,kontras_rendah,0.0,0.0,0,0,Sehat,Sehat
+teh_020.png,sehat,bayangan,0.0,0.035,0,1,Sehat,Sehat
+teh_021.png,ringan,normal,0.14,0.027,1,1,Sehat,Bercak Ringan
+teh_022.png,ringan,gelap,0.28,0.253,2,4,Bercak Ringan,Bercak Ringan
+teh_023.png,ringan,terang,0.51,0.311,2,2,Bercak Ringan,Bercak Ringan
+teh_024.png,ringan,kontras_rendah,0.25,0.114,1,1,Bercak Ringan,Bercak Ringan
+teh_025.png,ringan,bayangan,0.1,0.0,1,0,Sehat,Bercak Ringan
+teh_026.png,ringan,normal,0.14,0.179,1,4,Bercak Ringan,Bercak Ringan
+teh_027.png,ringan,gelap,0.21,0.335,1,6,Bercak Ringan,Bercak Ringan
+teh_028.png,ringan,terang,0.15,0.078,1,1,Sehat,Bercak Ringan
+teh_029.png,ringan,kontras_rendah,1.0,0.473,3,3,Bercak Ringan,Bercak Ringan
+teh_030.png,ringan,bayangan,0.57,0.451,3,4,Bercak Ringan,Bercak Ringan
+teh_031.png,ringan,normal,0.27,0.19,2,2,Bercak Ringan,Bercak Ringan
+teh_032.png,ringan,gelap,0.4,0.315,2,2,Bercak Ringan,Bercak Ringan
+teh_033.png,ringan,terang,1.05,0.618,3,3,Bercak Ringan,Bercak Ringan
+teh_034.png,ringan,kontras_rendah,0.28,0.09,2,2,Sehat,Bercak Ringan
+teh_035.png,ringan,bayangan,0.21,0.165,1,3,Bercak Ringan,Bercak Ringan
+teh_036.png,ringan,normal,0.81,0.554,3,3,Bercak Ringan,Bercak Ringan
+teh_037.png,ringan,gelap,0.37,0.392,2,4,Bercak Ringan,Bercak Ringan
+teh_038.png,ringan,terang,0.39,0.292,3,3,Bercak Ringan,Bercak Ringan
+teh_039.png,ringan,kontras_rendah,0.67,0.148,2,2,Bercak Ringan,Bercak Ringan
+teh_040.png,ringan,bayangan,1.05,0.693,3,3,Bercak Ringan,Bercak Ringan
+teh_041.png,berat,normal,3.79,2.56,6,5,Bercak Berat,Bercak Berat
+teh_042.png,berat,gelap,6.12,5.826,10,10,Bercak Berat,Bercak Berat
+teh_043.png,berat,terang,7.46,5.431,11,11,Bercak Berat,Bercak Berat
+teh_044.png,berat,kontras_rendah,7.21,0.803,11,5,Bercak Ringan,Bercak Berat
+teh_045.png,berat,bayangan,3.04,2.68,7,7,Bercak Berat,Bercak Berat
+teh_046.png,berat,normal,7.72,6.603,12,15,Bercak Berat,Bercak Berat
+teh_047.png,berat,gelap,4.82,4.225,7,7,Bercak Berat,Bercak Berat
+teh_048.png,berat,terang,3.25,2.596,6,8,Bercak Berat,Bercak Berat
+teh_049.png,berat,kontras_rendah,3.31,2.325,6,6,Bercak Berat,Bercak Berat
+teh_050.png,berat,bayangan,2.93,2.371,6,6,Bercak Berat,Bercak Berat
+teh_051.png,berat,normal,5.41,4.867,9,9,Bercak Berat,Bercak Berat
+teh_052.png,berat,gelap,6.35,5.836,9,11,Bercak Berat,Bercak Berat
+teh_053.png,berat,terang,2.64,1.983,6,6,Bercak Ringan,Bercak Berat
+teh_054.png,berat,kontras_rendah,4.82,2.313,10,10,Bercak Berat,Bercak Berat
+teh_055.png,berat,bayangan,6.52,5.504,10,12,Bercak Berat,Bercak Berat
+teh_056.png,berat,normal,5.31,3.376,7,7,Bercak Berat,Bercak Berat
+teh_057.png,berat,gelap,4.13,2.49,8,7,Bercak Berat,Bercak Berat
+teh_058.png,berat,terang,4.23,2.578,8,8,Bercak Berat,Bercak Berat
+teh_059.png,berat,kontras_rendah,6.87,4.851,10,10,Bercak Berat,Bercak Berat
+teh_060.png,berat,bayangan,4.21,3.261,7,7,Bercak Berat,Bercak Berat
